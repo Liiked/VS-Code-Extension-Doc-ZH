@@ -203,7 +203,7 @@ test:
 
 ### GitLab CI 自动化发布
 
-1. 使用 [GitLab CI 文档](https://docs.gitlab.com/ee/ci/variables/README.html#mask-a-cicd-variable)将 `VSCE_PAT` 设置为掩码变量。
+1. 使用 [GitLab CI 文档](https://docs.gitlab.com/ci/variables/#mask-a-cicd-variable)将 `VSCE_PAT` 设置为掩码变量。
 2. 将 `vsce` 安装为 `devDependencies`（`npm install @vscode/vsce --save-dev` 或 `yarn add @vscode/vsce --dev`）。
 3. 在 `package.json` 中声明一个不包含 PAT 的 `deploy` 脚本。
     ```json
